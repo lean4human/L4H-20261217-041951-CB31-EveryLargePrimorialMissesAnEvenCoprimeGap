@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-041951-CB31-EveryLargePrimorialMissesAnEvenCoprimeGap",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "49a09e96e66d9eb0ac14b5ed1068a270f629b7340a915fe8af80bfd7886ad025",
+      "source": {
+        "revision": "445ddb65cccc3ed0af5bcd2a0fd6e92380b0eba0",
+        "path": "README.md",
+        "sha256": "91d3f22bd0c36bf1f4792e509e1b431504f22c2fc118d5b8f0b9031d68847935",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 232 (PDF p. 8), between equations (17) and (18), the sentence beginning “In fact the conjecture may fail”, immediately after the counterexample credited to Lacampagne and Selfridge.",
+        "prior_credit": "Paul Erdős proposed the eventual failure of full coverage in the cited paper. In the preceding sentence he credits Lacampagne and Selfridge with showing that the sixth primorial has maximum gap 22 and omits gap 20, refuting the earlier claim of coverage for every index from the third onward."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an integer $K\\ge 3$ such that for every integer $k\\ge K$ there is a positive even integer $t<M_k$ that does not belong to $G_k$?",
+          "title": "Is an even gap below the maximum missing for every sufficiently large primorial? (Erdős Problem 854)",
+          "value": "The proposition asks whether a missing even gap below the current maximum is guaranteed at every index from some threshold onward. Its negation would give full coverage at arbitrarily large indices."
+        },
+        "zh": {
+          "statement": "是否存在整数 $K\\ge 3$，使得对每个整数 $k\\ge K$，都存在一个正偶整数 $t<M_k$ 满足 $t\\notin G_k$？",
+          "title": "每个充分大的素数连乘积都缺少一个小于最大间隔的偶间隔吗（埃尔德什第 854 题）",
+          "value": "命题考察从某个下标开始，是否每个素数连乘积都缺少一个小于自身最大间隔的偶间隔。否证则意味着任意大的下标之后仍能找到一个偶间隔全覆盖的例子。"
+        }
+      }
+    }
+  }
 }
